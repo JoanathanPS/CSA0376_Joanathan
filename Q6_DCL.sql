@@ -1,0 +1,1 @@
+-- SQL code for Q6: DCL GRANT, REVOKE

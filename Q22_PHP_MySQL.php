@@ -1,0 +1,1 @@
+<?php // PHP + MySQL connectivity example ?>

@@ -1,0 +1,1 @@
+-- SQL code for Q20: String functions REPLACE, REPEAT, REVERSE, RIGHT, LEFT, RPAD, LPAD

@@ -1,0 +1,1 @@
+-- SQL code for Q11: Joins (EquiJoin, InnerJoin, OuterJoin)

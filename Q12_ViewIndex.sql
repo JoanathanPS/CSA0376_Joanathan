@@ -1,0 +1,1 @@
+-- SQL code for Q12: VIEW and INDEX

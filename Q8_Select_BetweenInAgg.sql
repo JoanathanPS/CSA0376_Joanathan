@@ -1,0 +1,1 @@
+-- SQL code for Q8: SELECT with BETWEEN, IN, Aggregate functions

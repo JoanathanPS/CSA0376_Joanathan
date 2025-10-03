@@ -1,0 +1,1 @@
+-- SQL code for Q9: SELECT with GROUP BY, HAVING, ORDER BY

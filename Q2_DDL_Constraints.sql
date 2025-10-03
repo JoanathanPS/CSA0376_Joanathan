@@ -1,0 +1,1 @@
+-- SQL code for Q2: DDL with Constraints (PK, FK, UNIQUE, CHECK, DEFAULT, NOT NULL)

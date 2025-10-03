@@ -1,0 +1,1 @@
+-- SQL code for Q1: DDL using CREATE, ALTER, TRUNCATE, DROP

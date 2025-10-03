@@ -1,0 +1,1 @@
+-- SQL code for Q21: String functions SPACE, SUBSTR, UPPER, LOWER, TRIM, LENGTH

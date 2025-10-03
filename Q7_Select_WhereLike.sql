@@ -1,0 +1,1 @@
+-- SQL code for Q7: SELECT with WHERE, LIKE
